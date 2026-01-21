@@ -1,0 +1,34 @@
+body{
+    background-color: rgb(216, 204, 39);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.quiz-container{
+    background: white;
+    color: #333;
+    padding: 30px;
+}
+.btn{
+    display:block;
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border: 1px solid rgb(13, 181, 187);
+    border-radius:5px;
+    background:white;
+}
+#next-btn{
+    background-color:#2563eb;
+    color:white;
+    border:none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor:pointer;
+
+}
